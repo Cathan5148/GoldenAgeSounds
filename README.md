@@ -8,6 +8,7 @@ The sounds of the Golden Age Heropack. The game downloads them by itself: `sound
 - `3.zip`: all of 2.zip, and a rolling sound for Igor's wrecking ball that goes on without a break
 - `4.zip`: all of 3.zip, and the boom and gong of Iron Fist's Shockwave Slam
 - `5.zip`: all of 4.zip, but with four jump sounds for Iron Fist instead of one, and the game picks one at random
+- `6.zip`: all of 5.zip, but with four new jump sounds for Iron Fist, only air and cloth and without a thump at the start
 
 Keep the old zips, so older versions of the pack go on working.
 
@@ -54,7 +55,7 @@ They were mixed for this pack from recordings that are free to use (CC0 / public
 
 **sfx-kit/shape-changes**: `transform-grow.wav`, `transform-inflate.wav`, `transform-morph.wav`, `transform-shrink.wav`, `transform-stretch.wav`
 
-## Where the new sounds in 2.zip, 3.zip, 4.zip and 5.zip come from
+## Where the new sounds in 2.zip to 6.zip come from
 
 They are layered from recordings on [Freesound](https://freesound.org/) that their makers released as CC0 (public domain), taken from the [FSD50K](https://zenodo.org/records/4060432) data set. The number is the recording's Freesound id. These sounds are the same as in 1.zip: `apes/climb`, `apes/igor_grunt`, `apes/land`, `apes/leap`, `apes/miklho_roar`, `beetle/bertha`, `beetle/bertha_charge`, `beetle/sensors`, `beetle/wings`, `goblin/guns_loop`, `goblin/guns_stop`, `shehulk/calm`, `shehulk/smash`, `shehulk/transform`, `surfer/beam`, `surfer/beam_start`, `surfer/blast_loop`, `surfer/board`, `surfer/summon`.
 
