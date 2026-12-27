@@ -5,6 +5,7 @@ The sounds of the Golden Age Heropack. The game downloads them by itself: `sound
 - `0.zip`: Thor and Doctor Doom
 - `1.zip`: those, unchanged, and Silver Surfer, She-Hulk, Beetle, Leap-Frog, Boomerang, Green Goblin, Wonder Man, Iron Fist and the Super-Apes
 - `2.zip`: Thor and Doctor Doom unchanged, and most of the others made again from real recordings
+- `3.zip`: all of 2.zip, and a rolling sound for Igor's wrecking ball that goes on without a break
 
 Keep the old zips, so older versions of the pack go on working.
 
@@ -51,7 +52,7 @@ They were mixed for this pack from recordings that are free to use (CC0 / public
 
 **sfx-kit/shape-changes**: `transform-grow.wav`, `transform-inflate.wav`, `transform-morph.wav`, `transform-shrink.wav`, `transform-stretch.wav`
 
-## Where the new sounds in 2.zip come from
+## Where the new sounds in 2.zip and 3.zip come from
 
 They are layered from recordings on [Freesound](https://freesound.org/) that their makers released as CC0 (public domain), taken from the [FSD50K](https://zenodo.org/records/4060432) data set. The number is the recording's Freesound id. These sounds are the same as in 1.zip: `apes/climb`, `apes/igor_grunt`, `apes/land`, `apes/leap`, `apes/miklho_roar`, `beetle/bertha`, `beetle/bertha_charge`, `beetle/sensors`, `beetle/wings`, `goblin/guns_loop`, `goblin/guns_stop`, `shehulk/calm`, `shehulk/smash`, `shehulk/transform`, `surfer/beam`, `surfer/beam_start`, `surfer/blast_loop`, `surfer/board`, `surfer/summon`.
 
@@ -172,3 +173,6 @@ They are layered from recordings on [Freesound](https://freesound.org/) that the
 | Little Whoosh 1 | ch_ase | 423792 |
 | Sound of the wind | ritacataludo | 425044 |
 | sticky | Juandamb | 430710 |
+| Factory_Crane_Roll_Long.wav | mickyman5000 | 340633 |
+| Car Rattle.wav | JSdoubleL | 344610 |
+| gravel drive.wav | cognito perceptu | 97605 |
