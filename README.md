@@ -4,6 +4,7 @@ The sounds of the Golden Age Heropack. The game downloads them by itself: `sound
 
 - `0.zip`: Thor and Doctor Doom
 - `1.zip`: those, unchanged, and Silver Surfer, She-Hulk, Beetle, Leap-Frog, Boomerang, Green Goblin, Wonder Man, Iron Fist and the Super-Apes
+- `2.zip`: Thor and Doctor Doom unchanged, and most of the others made again from real recordings
 
 Keep the old zips, so older versions of the pack go on working.
 
@@ -49,3 +50,125 @@ They were mixed for this pack from recordings that are free to use (CC0 / public
 **sfx-kit/reverse-whooshes**: `reverse-whoosh-long-strong.wav`
 
 **sfx-kit/shape-changes**: `transform-grow.wav`, `transform-inflate.wav`, `transform-morph.wav`, `transform-shrink.wav`, `transform-stretch.wav`
+
+## Where the new sounds in 2.zip come from
+
+They are layered from recordings on [Freesound](https://freesound.org/) that their makers released as CC0 (public domain), taken from the [FSD50K](https://zenodo.org/records/4060432) data set. The number is the recording's Freesound id. These sounds are the same as in 1.zip: `apes/climb`, `apes/igor_grunt`, `apes/land`, `apes/leap`, `apes/miklho_roar`, `beetle/bertha`, `beetle/bertha_charge`, `beetle/sensors`, `beetle/wings`, `goblin/guns_loop`, `goblin/guns_stop`, `shehulk/calm`, `shehulk/smash`, `shehulk/transform`, `surfer/beam`, `surfer/beam_start`, `surfer/blast_loop`, `surfer/board`, `surfer/summon`.
+
+| Recording | By | Freesound id |
+|---|---|---|
+| Metal Door Slam_SoundSmith.wav | Lunardrive | 48980 |
+| rujido 3.wav | pepingrillin | 53759 |
+| rujido dos.wav | pepingrillin | 53760 |
+| Rubber Metal Wood Impact Collision Bang | qubodup | 54850 |
+| Multi-Swing Bamboo Staff Weapon Attack | qubodup | 60010 |
+| whoosh 24 | qubodup | 60011 |
+| howitzer_gun_shot_2_no_echo.flac | qubodup | 67507 |
+| m242_chain_gun_quick_burst_1.flac | qubodup | 67578 |
+| lightning strike.wav | parnellij | 74892 |
+| Dumpster_Diving.wav | 1sticky8 | 78484 |
+| snapping ruler vibration.aif | payattention | 82801 |
+| Explosion and Rubble/Debris | CkSned | 132929 |
+| Desk Thud.wav | JWMalahy | 146977 |
+| smack.wav | NelSunsFunhouse | 148444 |
+| Rocket Launch.wav | HolyMatt123 | 151402 |
+| gong bash time stretched fft | hiddenpersuader | 155463 |
+| Angry Growl | Matvej | 157890 |
+| Howitzer Artillery Gun Shot Sound Effect 02 | qubodup | 161342 |
+| Mk 46 30mm gun - single shot | qubodup | 162258 |
+| Railgun - Extremely LOUD Cannon | qubodup | 162260 |
+| Launching/Shooting Propelled Grenade | qubodup | 162361 |
+| Thud_metallic_1.wav | Adam_N | 164220 |
+| Explosion 1.wav | Deganoth | 165911 |
+| RippingCloth2.wav | FrogPrince79 | 172624 |
+| RippingCloth7.wav | FrogPrince79 | 172627 |
+| massive explosion | Hugofski | 177556 |
+| MrM_Gas_Steam_Escape.wav | mrmccormack | 182359 |
+| Plane Loop.flac | qubodup | 184723 |
+| dragonroar.wav | juryduty | 185069 |
+| BodyFall.wav | 000600 | 187136 |
+| F-15 Launch.flac | qubodup | 187708 |
+| Idle F-22 Jet Plane.flac | qubodup | 187734 |
+| Jet Plane Flyby.flac | qubodup | 189446 |
+| Drill spinning in open air.flac | neuroxik | 195063 |
+| Explosion.wav | Backlash12 | 195874 |
+| Thump.wav | Macif | 207824 |
+| Metal Boom | Johnnyfarmer | 209772 |
+| Gong sabi 1.wav | Veiler | 209918 |
+| ps_fast_flighby_01.wav | laribum | 215447 |
+| human grunts 3 | Halgrimm | 218895 |
+| monkey scream.wav | saraonsins | 219816 |
+| Spark sounds | xavimuse | 232841 |
+| Large Rocket Engine | Zovex | 237974 |
+| thunder.wav | hifijohn | 242586 |
+| woosh.wav | freakinbehemoth | 243400 |
+| fire-whoosh.wav | hnhnh | 244926 |
+| concrete_block2.wav | mannhawks | 248321 |
+| BOOMING PUNCHY EXPLOSION - close, big SCHOEPS MK41.wav | misosound | 251759 |
+| Takeoff 2 (Distant) | cliftonmcarlson | 251974 |
+| Wine Glass Sustained Note Bb3 | spectral9 | 256222 |
+| Gym Lights Powering Up | OBXJohn | 262510 |
+| swoosh.wav | PorkMuncher | 263595 |
+| Bullet Hit Metal | coolguy244e | 267893 |
+| lion_growls.wav | stratcat322 | 270383 |
+| F16 takeoff 2.WAV | Sandermotions | 276291 |
+| flapping cloth.wav | memuse | 280205 |
+| gong.aiff | benjaminharveydesign | 316642 |
+| Beast Roar from raw to finish.wav | cylon8472 | 326743 |
+| Howler Monkeys - short clip.wav | sethlind | 332724 |
+| Electric Drill - gear sound | Enoon | 333080 |
+| Blade-12.wav | shnur_ | 336982 |
+| Steel_Disk_Scrape_3.wav | mickyman5000 | 340606 |
+| Electricity 1 | PureAudioNinja | 341609 |
+| Electricity 4 | PureAudioNinja | 341612 |
+| Thump_002.wav | Brokenphono | 344153 |
+| Body fall_02.wav | Adam_N | 346694 |
+| thunder crack.wav | cognito perceptu | 347853 |
+| PUNCH-BOXING-02.wav | newagesoup | 348243 |
+| PUNCH-BOXING-01.wav | newagesoup | 348244 |
+| Bone Crunch.wav | GreatNate98 | 355052 |
+| splat.ogg | gprosser | 360942 |
+| #1 Thump Metal .wav | LittleLuigi | 363181 |
+| Huge Explosion Part 3 - Long Crash | benjaminharveydesign | 366086 |
+| Huge Explosion Part 2 - Impact | benjaminharveydesign | 366088 |
+| Tectonic Plates Collide | benjaminharveydesign | 366090 |
+| Explosion with Debris.wav | FxKid2 | 367622 |
+| Stone dropping to ground_northern87 | northern87 | 369981 |
+| dhumm.ogg | Problematist | 371752 |
+| Timpani - F2 (Timpani1_Hit_v3_rr1_Sum.wav) | Samulis | 373914 |
+| Gong (gong_hit_mf.wav) | Samulis | 375533 |
+| Gong (gong_hit_mf_2.wav) | Samulis | 375534 |
+| Gong (gong_hit_mf_3.wav) | Samulis | 375535 |
+| Bone Crunching.wav | Leafs67 | 379342 |
+| Anvil - Lokomo A 100 kg - Forging very hot steel 1 time | ldezem | 386119 |
+| Chain pulley 750kg - Pulled up 1 short | ldezem | 386172 |
+| Chain pulley 750kg - Pulled down 1 short | ldezem | 386173 |
+| Steel - Chain drop | ldezem | 386213 |
+| Power hammer - Billeter Klunz 50kg - Suction vent end | ldezem | 386360 |
+| Power hammer - Billeter Klunz 50kg - Suction vent start long | ldezem | 386370 |
+| Power hammer - Billeter Klunz 50kg - Suction vent end long | ldezem | 386371 |
+| Fire.wav | ken788 | 386751 |
+| Fire -massive no cracking.wav | Aegersum | 387924 |
+| Singing Bowl_23042017 02 RAW | cabled_mess | 389523 |
+| thump- cloth | morganveilleux | 389999 |
+| RockScrape03.wav | nickyg11p | 390858 |
+| Drawing a sword | Denys | 394338 |
+| Humming Electric Sound.mp3 | jasonlee3071 | 394731 |
+| Welding_Electric Sparks.wav | weaveofkev | 396240 |
+| Whoosh | Locky_bee | 398608 |
+| metallic thumps.wav | eardeer | 400866 |
+| Deep Thumps.wav | eardeer | 400997 |
+| Jet_Fly_By.wav | DRFX | 401255 |
+| Explosion (Pas).wav | studiomandragore | 401628 |
+| Live Swoosh_07.wav | s-cheremisinov | 402189 |
+| Generator.wav | Yin_Yang_Jake007 | 406110 |
+| door metal big heavy close kinda slam thud echo offmic.wav | kyles | 406197 |
+| Wind_Arctic_Storm_Breeze-004.wav | erothebest | 407010 |
+| Roar.wav | waxsocks | 410343 |
+| Energy impact 1 | ihitokage | 413219 |
+| Refrigerator Hum | p0lter | 413566 |
+| singing bowl - single strike 5 | s-light | 415136 |
+| Spring loaded release | KieranKeegan | 418229 |
+| Little Whoosh 1 | ch_ase | 423792 |
+| Sound of the wind | ritacataludo | 425044 |
+| sticky | Juandamb | 430710 |
