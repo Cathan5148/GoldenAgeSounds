@@ -9,8 +9,14 @@ The sounds of the Golden Age Heropack. The game downloads them by itself: `sound
 - `4.zip`: all of 3.zip, and the boom and gong of Iron Fist's Shockwave Slam
 - `5.zip`: all of 4.zip, but with four jump sounds for Iron Fist instead of one, and the game picks one at random
 - `6.zip`: all of 5.zip, but with four new jump sounds for Iron Fist, only air and cloth and without a thump at the start
+- `7.zip`: all of 6.zip, and a sound for Doctor Doom's Implosion
+- `8.zip`: all of 7.zip, and Spider-Man's spider sense
 
 Keep the old zips, so older versions of the pack go on working.
+
+## Where the spider sense in 8.zip comes from
+
+`spider/sense.ogg` is the sound of [Spider-Man Spidey sense Effect -spider verse Green Screen free to use](https://www.youtube.com/watch?v=ean4VvlObcM) by Christian Gacha Animation, who writes there: "I made it myself" and "this is free to use".
 
 ## Where the new sounds in 1.zip come from
 
