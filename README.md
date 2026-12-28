@@ -11,6 +11,7 @@ The sounds of the Golden Age Heropack. The game downloads them by itself: `sound
 - `6.zip`: all of 5.zip, but with four new jump sounds for Iron Fist, only air and cloth and without a thump at the start
 - `7.zip`: all of 6.zip, and a sound for Doctor Doom's Implosion
 - `8.zip`: all of 7.zip, and Spider-Man's spider sense
+- `10.zip`: all of 8.zip, and five claw swipes for Tigra, one of them at random with every swipe
 
 Keep the old zips, so older versions of the pack go on working.
 
@@ -190,3 +191,8 @@ They are layered from recordings on [Freesound](https://freesound.org/) that the
 | Wing Flap (Flag Flapping) 2a | ani_music | 244978 |
 | Flapping Foley | bbrocer | 381954 |
 | Swoosh 15 Windy | qubodup | 60002 |
+| swish whip.wav | blukotek | 254871 |
+| Single Swish | deleted_user_6479820 | 388281 |
+| swing | ssierra1202 | 391952 |
+| Multiple Swish | deleted_user_6479820 | 395418 |
+| Live Swoosh_30.wav | s-cheremisinov | 402260 |
